@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Impact Digital - Our Services</title>
+  <link rel="stylesheet" href="styles/presentation.css">
+  <style>
+   
+  </style>
+</head>
+<body>
+<header>
+    <div class="logo">
+      <span>IB</span>
+      <span>IBRIGHT WAVE</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="home.html" >HOME</a></li>
+        <li><a href="About us.html">ABOUT US</a></li>
+        <li><a href="service.html" >SERVICES</a></li>
+        <!-- <li><a href="Presentation.html" class="active">PRESENTATION</a></li> -->
+      </ul>
+    </nav>
+    <button class="call-btn"><a href="Call us.html">CALL US</a></button>
+  </header>
+
+  <!-- Header Section -->
+  <section class="hero">
+    <h1>Our  Presentation</h1>
+  </section> 
+  
+   <section class="leadership-section">
+    <h1>Leadership</h1>
+    <div class="carousel-container">
+      <div class="carousel-track" id="carouselTrack">
+        <!-- Repeat for each team member -->
+        <div class="profile-card">
+          <div class="profile-photo" style="background-image: url('styles/images/CEO.jpg');"></div>
+          <div class="profile-title">CHARLOTTE AAFI-SMART DARKO</div>
+          <div class="profile-role">CHIEF EXECUTIVE OFFICER (CEO)</div>
+          <div class="profile-description">
+            Accra-born manager with a passion for creative delivery. Alex has led digital transformation projects and managed creative teams for brands like MTN Ghana, Stanbic Bank, Glico, and Surfline.
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-photo" style="background-image: url('styles/images/PRODUCTION\ MANAGER.jpg');"></div>
+          <div class="profile-title">BENJAMIN OWUSU ASARE</div>
+          <div class="profile-role">PRODUCTION MANAGER</div>
+          <div class="profile-description">
+            Dynamic strategist with expertise in development rigour, strategic processes, and creative direction. Jade has worked across development, impact, and private sectors.
+          </div>
+        </div>
+
+        <!-- Add 7 more team members -->
+        <div class="profile-card">
+          <div class="profile-photo" style="background-image: url('styles/images/ACCOUNTS\ MANAGER.jpg');"></div>
+          <div class="profile-title">ABIGAIL DONKOR</div>
+          <div class="profile-role">ACCOUNTS MANAGER</div>
+          <div class="profile-description">
+            Expert in brand storytelling and visual design, Kwame brings bold ideas to life across digital platforms.
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-photo" style="background-image: url('styles/images/HR\ MANAGER.jpg');"></div>
+          <div class="profile-title">NYARKOH ALBERTA</div>
+          <div class="profile-role">HR MANAGER</div>
+          <div class="profile-description">
+            Ama ensures intuitive user experiences through research-driven design and seamless interaction flows.
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-photo" style="background-image: url('styles/images/PRAND\ SOCIAL\ MEDIA.jpg');"></div>
+          <div class="profile-title">ANDY PONABIRI</div>
+          <div class="profile-role">PRAND SOCIAL MEDIA MANAGER</div>
+          <div class="profile-description">
+            Daniel bridges business goals with tech innovation, crafting scalable digital solutions.
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-photo" style="background-image: url('styles/images/CONTENT\ LEADER.jpg');"></div>
+          <div class="profile-title">ADAMS AURELIAN BAKULI</div>
+          <div class="profile-role">CONTENT LEAD</div>
+          <div class="profile-description">
+            Esi structures impactful narratives and content strategies for brand growth and engagement.
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-photo" style="background-image: url('styles/images/DATA\ ANALYST.jpg');"></div>
+          <div class="profile-title">ZAHARA ADAM MASHUD</div>
+          <div class="profile-role">DATA ANALYST</div>
+          <div class="profile-description">
+            Yaw decodes data into insights, optimizing campaigns and user journeys across platforms.
+          </div>
+        </div>
+
+        <div class="profile-card">
+          <div class="profile-photo" style="background-image: url('styles/images/CREATIVE\ DESIGN.jpg');"></div>
+          <div class="profile-title">APPIAH CECIL</div>
+          <div class="profile-role">Creative DESIGNER</div>
+          <div class="profile-description">
+            Nana drives creative experimentation and future-forward thinking across all projects.
+          </div>
+        </div>
+
+        <!-- <div class="profile-card"> 
+          <div class="profile-photo" style="background-image: url('kojo-asante.jpg');"></div>
+          <div class="profile-title">Kojo Asante</div>
+          <div class="profile-role">Operations Manager</div>
+          <div class="profile-description">
+            Kojo ensures smooth execution and delivery, aligning teams and timelines with precision.
+          </div> -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+   <script>
+    const track = document.getElementById('carouselTrack');
+    const cardWidth = 340; // card width + margin
+    let index = 0;
+    const totalCards = track.children.length;
+
+    function autoScroll() {
+      index = (index + 1) % totalCards;
+      track.style.transform = `translateX(-${index * cardWidth}px)`;
+    }
+
+    setInterval(autoScroll, 5000);
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+ 
+
+ 
